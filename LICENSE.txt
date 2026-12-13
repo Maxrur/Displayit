@@ -1,0 +1,16 @@
+Displayit
+Copyright © 2026 Masrur Ahmed. All rights reserved.
+
+Displayit, its name, its logo, the Mac app, the browser preview and all of their code,
+designs and artwork are the property of Masrur Ahmed.
+
+You may install and use this copy for your own personal use. You may not copy,
+modify, redistribute, sublicense, sell or publish Displayit, its code or its logo,
+in whole or in part, without written permission from Masrur Ahmed.
+
+Displayit is provided "as is", without warranty of any kind.
+
+Instagram, YouTube, Facebook, DaVinci Resolve, Premiere Pro and After Effects
+are trademarks of their respective owners. Displayit is not affiliated with or
+endorsed by them; their names are used only to describe the preview layouts and
+the editing apps Displayit works with.

@@ -1,0 +1,76 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:2000px;height:1050px;overflow:hidden;font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;
+  background:#1d46e0;
+  background-image:linear-gradient(rgba(255,255,255,.22) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.22) 1.5px,transparent 1.5px);
+  background-size:133.3px 133.3px;background-position:0 0;position:relative;color:#0b1a4a}
+.check{position:absolute;left:134px;top:134px;width:132px;height:132px;border-radius:50%;border:3px solid rgba(255,255,255,.35);display:grid;place-items:center}
+.check svg{width:52px;height:52px;stroke:rgba(255,255,255,.6);stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pill{position:absolute;left:268px;top:134px;width:664px;height:132px;border-radius:99px;border:4px solid #fff;display:flex;align-items:center;justify-content:center;gap:24px;color:#fff;font-weight:800;font-size:42px;letter-spacing:1px}
+.pill span{color:#b9c7ff}
+.brand{position:absolute;right:134px;top:134px;display:flex;align-items:center;gap:28px;color:#fff;font-weight:800;font-size:46px}
+.brand img{width:132px;height:132px;border-radius:30px;box-shadow:0 0 0 4px #fff,0 18px 40px rgba(0,0,0,.25)}
+.card{position:absolute;left:268px;top:453px;width:1066px;height:700px;border-radius:52px;background:#e9ecfb;padding:72px 72px}
+.card h1{font-size:46px;font-weight:800;color:#0b1a4a;letter-spacing:-.5px}
+.card p.sub{font-size:24px;color:#5d6890;margin-top:16px}
+.tiles{display:flex;gap:24px;margin-top:50px}
+.tile{position:relative;width:408px;height:196px;border-radius:22px;overflow:hidden}
+.tile b{position:absolute;left:16px;bottom:16px;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);color:#fff;font-size:20px;font-weight:700;padding:6px 12px;border-radius:12px}
+.t1{background:radial-gradient(circle at 75% 30%,#e0204d 0,transparent 45%),radial-gradient(circle at 25% 75%,#f2c21b 0,transparent 45%),radial-gradient(circle at 50% 60%,#f0641e 0,transparent 40%),#160406}
+.t2{background:linear-gradient(transparent 62%,#3a1f33 62% 76%,#1d1221 76%),radial-gradient(circle at 70% 52%,#ffe9b8 0 9%,transparent 10%),linear-gradient(#2a3470,#ee7a5c 55%,#ffcc85)}
+.chips{display:flex;gap:10px;margin-top:18px}
+.chip{height:26px;width:37px;border-radius:7px}
+.label{font-size:22px;color:#5d6890;font-weight:600;margin-top:46px}
+.connect{display:flex;align-items:center;gap:14px;margin-top:14px;padding-bottom:16px;border-bottom:3px solid #cfd5ee;font-size:28px;color:#0b1a4a}
+.connect small{font-size:22px;color:#8592c2}
+.connect .tag{margin-left:auto;background:#1d46e0;color:#fff;font-size:19px;font-weight:800;padding:7px 15px;border-radius:99px;letter-spacing:.5px}
+.shadow{position:absolute;left:1237px;top:453px;width:100px;height:493px;border-radius:0 0 0 40px;background:#7f97ec}
+.panel{position:absolute;left:1267px;top:400px;width:466px;height:510px;border-radius:30px;background:#fff;padding:13px;box-shadow:0 30px 60px rgba(10,20,80,.25)}
+.tabs{display:flex;gap:12px}
+.tabs div{flex:1;height:43px;border:2px solid #dfe3f1;border-radius:6px;display:grid;place-items:center;font-size:19px;font-weight:600;color:#0b1a4a}
+.tabs .on{background:#1d46e0;border-color:#1d46e0;color:#fff}
+.panel h2{text-align:center;font-size:26px;font-weight:800;margin:34px 0 22px;border-top:2px solid #eef0f7;padding-top:30px}
+.feat{display:flex;gap:20px;align-items:center;margin:0 20px;padding:18px 0;border-bottom:2px solid #eef0f7}
+.feat:last-child{border:0}
+.feat i{width:62px;height:62px;border-radius:14px;background:#eef1fb;display:grid;place-items:center;flex:none}
+.feat svg{width:30px;height:30px;stroke:#1d46e0;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.feat b{font-size:23px;display:block}
+.feat span{font-size:19px;color:#6a759c}
+</style></head>
+<body>
+<div class="check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+<div class="pill">LIVE ON YOUR PHONE <span>1.0</span></div>
+<div class="brand">Displayit <img src="../Logo.png" alt=""></div>
+
+<div class="shadow"></div>
+<div class="card">
+  <h1>See your edit as it will post</h1>
+  <p class="sub">Your editor's preview, framed as Instagram, YouTube or Facebook · with sound</p>
+  <div class="tiles">
+    <div class="tile t1"><b>Reel · Story · Post</b></div>
+    <div class="tile t2"><b>Shorts · Facebook</b></div>
+  </div>
+  <div class="chips">
+    <div class="chip" style="background:linear-gradient(135deg,#f9ce34,#ee2a7b,#6228d7)"></div>
+    <div class="chip" style="background:#ff0033"></div>
+    <div class="chip" style="background:#1877f2"></div>
+    <div class="chip" style="background:linear-gradient(135deg,#2b2b2b,#000)"></div>
+  </div>
+  <div class="label">Connect</div>
+  <div class="connect">
+    <svg viewBox="0 0 24 24" style="width:32px;height:32px;stroke:#1d46e0;stroke-width:2;fill:none"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v7M14 20h3"/></svg>
+    Scan the QR code <small>· iPhone, Android or any browser</small>
+    <span class="tag">SAME WI-FI</span>
+  </div>
+</div>
+
+<div class="panel">
+  <div class="tabs"><div class="on">Resolve</div><div>After Effects</div><div>Premiere</div></div>
+  <h2>Exact frame</h2>
+  <div class="feat"><i><svg viewBox="0 0 24 24"><path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4"/></svg></i><div><b>Project size, up to 4K</b><span>Reads your timeline or comp</span></div></div>
+  <div class="feat"><i><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></i><div><b>Sound on the phone</b><span>In sync with the picture</span></div></div>
+  <div class="feat"><i><svg viewBox="0 0 24 24"><path d="M4 7h11l-3-3M20 17H9l3 3"/></svg></i><div><b>Follows your editor</b><span>Switch apps, it switches too</span></div></div>
+</div>
+</body></html>

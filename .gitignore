@@ -1,0 +1,9 @@
+.DS_Store
+build/
+Share/
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+/.private-backup/
+/Displayit.zip
