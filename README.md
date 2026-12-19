@@ -4,6 +4,8 @@ Preview your edit on a phone while you work in Premiere Pro, After Effects or Da
 
 **[Download Displayit.zip for Apple silicon](https://github.com/Maxrur/Displayit/releases/latest/download/Displayit.zip)** · [Release notes](https://github.com/Maxrur/Displayit/releases/latest) · [Masrur Artworks](https://masrurart.com/tool-displayit.html)
 
+> **Opening it for the first time?** Apps from outside the App Store can show a warning the first time you open them. On a Mac, go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway**. This is normal for independent apps, and you only need to do it once.
+
 ![Displayit preview on a phone](Brand/Marketing/Displayit-Marketing.png)
 
 ## Install on your Mac
